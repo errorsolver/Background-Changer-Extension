@@ -1,0 +1,31 @@
+html {
+	border-radius: 8px;
+	-webkit-border-radius: 8px;
+	-moz-border-radius: 8px;
+	-ms-border-radius: 8px;
+	-o-border-radius: 8px;
+}
+
+body {
+	width: 120px;
+	padding: 10px;
+	font-family: sans-serif;
+}
+
+h1 {
+	font-size: 14px;
+	margin-bottom: 10px;
+	text-align: center;
+}
+
+button {
+	width: 100%;
+	padding: 8px;
+
+	border-color: white;
+	border-radius: 8px;
+	-webkit-border-radius: 8px;
+	-moz-border-radius: 8px;
+	-ms-border-radius: 8px;
+	-o-border-radius: 8px;
+}
