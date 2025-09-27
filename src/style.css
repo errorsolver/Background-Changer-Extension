@@ -1,0 +1,57 @@
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	margin: 0;
+	padding: 20px;
+	width: 150px;
+	background: #fff; /* warna background */
+	border-radius: 16px; /* sudut bulat */
+	overflow: hidden; /* biar isi nggak keluar dari sudut */
+}
+
+h1 {
+	font-size: 16px;
+	text-align: center;
+    margin: 0;
+}
+
+button {
+	min-width: 44px;
+	min-height: 44px;
+
+	padding: 10px;
+
+	border-radius: 8px;
+	box-shadow: 0 5px 0 #00000018;
+
+	-webkit-border-radius: 8px;
+	-moz-border-radius: 8px;
+	-ms-border-radius: 8px;
+	-o-border-radius: 8px;
+}
+
+button:active {
+	translate: 0 2px;
+	box-shadow: 0 3px 0 #00000018;
+}
+
+.m-auto {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+}
+
+.mb-1 {
+    margin-bottom: 4px;
+}
+.mb-2 {
+    margin-bottom: 8px;
+}
+.mb-3 {
+    margin-bottom: 12px;
+}
+.mb-4 {
+    margin-bottom: 16px;
+}
+.mb-5 {
+    margin-bottom: 20px;
+}
