@@ -4,20 +4,6 @@ document
 		init(changeRandomColor)
 	})
 
-const currentTab = {
-	active: true,
-	currentWindow: true,
-}
-
-const getCurrentTabId = tabs => {
-	return tabs[0].id
-}
-
-const isNoBGChange =
-	(!document.body.style.backgroundColor &&
-		document.body.style.backgroundColor !== '') ||
-	document.body.style.backgroundColor === 'initial'
-
 function init(cb) {
 	chrome.tabs.query(currentTab, tabs => {
 		chrome.scripting.executeScript({
